@@ -1,0 +1,10 @@
+.vscode/
+skin cancer dataset/
+skin cancer dataset_augmented/
+skin cancer dataset_test/
+Augmented_Dataset_Split/
+*.zip
+*.h5
+*.pdf
+*.docx
+*.pptx
